@@ -1,0 +1,7 @@
+quarkus:
+  langchain4j:
+    ollama:
+      base-url: http://localhost:11434
+      chat-model:
+        model-id: lamma3.2
+      timeout: 60s
